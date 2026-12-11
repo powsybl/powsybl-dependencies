@@ -43,12 +43,12 @@
     </developers>
 
     <properties>
-        <powsybl-core.version>7.5.0</powsybl-core.version>
-        <powsybl-network-analysis.version>3.0.0</powsybl-network-analysis.version>
+        <powsybl-core.version>7.5.1</powsybl-core.version>
+        <powsybl-network-analysis.version>3.0.1</powsybl-network-analysis.version>
         <powsybl-diagram.version>5.7.0</powsybl-diagram.version>
         <powsybl-dynawo.version>3.5.0</powsybl-dynawo.version>
         <powsybl-entsoe.version>3.5.0</powsybl-entsoe.version>
-        <powsybl-open-rao.version>7.6.0</powsybl-open-rao.version>
+        <powsybl-open-rao.version>7.6.1</powsybl-open-rao.version>
     </properties>
 
     <dependencyManagement>
