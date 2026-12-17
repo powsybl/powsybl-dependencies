@@ -12,6 +12,7 @@ Below are the tables of the compatible releases of PowSyBl repositories for the 
 
 | powsybl-dependencies |   [powsybl-core](https://github.com/powsybl/powsybl-core/releases)   | [powsybl-network-analysis](https://github.com/powsybl/powsybl-network-analysis/releases) | [powsybl-diagram](https://github.com/powsybl/powsybl-diagram/releases)  |  [powsybl-dynawo](https://github.com/powsybl/powsybl-dynawo/releases)  |   [powsybl-entsoe](https://github.com/powsybl/powsybl-entsoe/releases)   | [powsybl-open-rao](https://github.com/powsybl/powsybl-open-rao/releases) |
 |:--------------------:|:--------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|:-----------------------------------------------------------------------:|:----------------------------------------------------------------------:|:------------------------------------------------------------------------:|:------------------------------------------------------------------------:|
+|       2026.3.1       | [7.5.1](https://github.com/powsybl/powsybl-core/releases/tag/v7.5.1) | [3.0.2](https://github.com/powsybl/powsybl-network-analysis/releases/tag/v3.0.2)         | [5.7.0](https://github.com/powsybl/powsybl-diagram/releases/tag/v5.7.0) | [3.5.0](https://github.com/powsybl/powsybl-dynawo/releases/tag/v3.5.0) |  [3.5.0](https://github.com/powsybl/powsybl-entsoe/releases/tag/v3.5.0)  | [7.6.1](https://github.com/powsybl/powsybl-open-rao/releases/tag/v7.6.1) |
 |       2026.3.0       | [7.5.1](https://github.com/powsybl/powsybl-core/releases/tag/v7.5.1) | [3.0.1](https://github.com/powsybl/powsybl-network-analysis/releases/tag/v3.0.1)         | [5.7.0](https://github.com/powsybl/powsybl-diagram/releases/tag/v5.7.0) | [3.5.0](https://github.com/powsybl/powsybl-dynawo/releases/tag/v3.5.0) |  [3.5.0](https://github.com/powsybl/powsybl-entsoe/releases/tag/v3.5.0)  | [7.6.1](https://github.com/powsybl/powsybl-open-rao/releases/tag/v7.6.1) |
 
 
@@ -101,7 +102,7 @@ To start using PowSyBl Dependencies, include it in the dependency management of 
         <dependency>
             <groupId>com.powsybl</groupId>
             <artifactId>powsybl-dependencies</artifactId>
-            <version>2026.3.0</version>
+            <version>2026.3.1</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>
