@@ -44,7 +44,7 @@
 
     <properties>
         <powsybl-core.version>7.5.1</powsybl-core.version>
-        <powsybl-network-analysis.version>3.0.1</powsybl-network-analysis.version>
+        <powsybl-network-analysis.version>3.0.2</powsybl-network-analysis.version>
         <powsybl-diagram.version>5.7.0</powsybl-diagram.version>
         <powsybl-dynawo.version>3.5.0</powsybl-dynawo.version>
         <powsybl-entsoe.version>3.5.0</powsybl-entsoe.version>
